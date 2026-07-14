@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Definitions for Gradients and Filters -->
+  <defs>
+    <!-- Green Gradient -->
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27803B" />
+      <stop offset="100%" stop-color="#144C20" />
+    </linearGradient>
+    
+    <!-- Orange Gradient -->
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9800" />
+      <stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+    
+    <!-- Gold Gradient for Wheat and Oil -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#FF8F00" />
+    </linearGradient>
+
+    <!-- Warm Cream Gradient for Sack -->
+    <linearGradient id="creamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFEBE9" />
+      <stop offset="100%" stop-color="#D7CCC8" />
+    </linearGradient>
+
+    <!-- Shadow Filter for 3D premium feel -->
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- BACKGROUND: Fully transparent to blend into any layout -->
+
+  <!-- ================= LOGO SYMBOL (CIRCLE & BASKET & ITEMS) ================= -->
+  <g id="logoSymbol" filter="url(#subtleShadow)">
+    
+    <!-- Outer green circular frame (open at the bottom for basket) -->
+    <path d="M 125,220 A 130,130 0 1,1 375,220" fill="none" stroke="url(#greenGrad)" stroke-width="8" stroke-linecap="round" />
+
+    <!-- Stalk of Wheat/Rice (Left Side curving up) -->
+    <g id="wheatStalk" fill="url(#goldGrad)">
+      <path d="M 115,260 Q 95,200 150,135 Q 155,130 160,135 Q 160,140 155,145 Q 105,205 125,260 Z" fill="url(#greenGrad)" opacity="0.3" />
+      <!-- Grain Kernels -->
+      <path d="M 148,135 C 145,125 135,120 132,128 C 130,136 138,142 142,142 Z" />
+      <path d="M 140,150 C 130,145 125,135 128,128 C 131,121 142,130 142,138 Z" />
+      <path d="M 132,165 C 122,160 115,150 118,143 C 121,136 132,145 132,153 Z" />
+      <path d="M 125,180 C 115,175 108,165 111,158 C 114,151 125,160 125,168 Z" />
+      <path d="M 118,198 C 108,193 101,183 104,176 C 107,169 118,178 118,186 Z" />
+      <path d="M 112,216 C 102,211 95,201 98,194 C 101,187 112,196 112,204 Z" />
+      <path d="M 108,235 C 98,230 91,220 94,213 C 97,206 108,215 108,223 Z" />
+      <path d="M 106,254 C 96,249 89,239 92,232 C 95,225 106,234 106,242 Z" />
+    </g>
+
+    <!-- Large Organic Leaf (Right Side curving out) -->
+    <g id="rightLeaf">
+      <path d="M 360,225 C 385,215 440,215 460,195 C 465,190 460,215 445,235 C 420,265 375,270 345,260 Z" fill="url(#greenGrad)" />
+      <!-- Leaf center vein -->
+      <path d="M 358,226 Q 410,225 460,195" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5" />
+    </g>
+
+    <!-- SHOP AWNING (Tenda Warung) at the top of circle -->
+    <g id="shopAwning">
+      <!-- Main awning body backing -->
+      <path d="M 150,135 L 350,135 L 370,165 L 130,165 Z" fill="#E65100" />
+      <!-- Striped Segments (Orange and Yellow) -->
+      <!-- Segment 1 (Leftmost, Orange) -->
+      <path d="M 150,135 L 180,135 L 170,165 L 130,165 Z" fill="url(#orangeGrad)" />
+      <path d="M 150,165 C 160,172 170,165 170,165" fill="none" stroke="url(#orangeGrad)" stroke-width="8" stroke-linecap="round" />
+      <!-- Segment 2 (Yellow) -->
+      <path d="M 180,135 L 215,135 L 210,165 L 170,165 Z" fill="url(#goldGrad)" />
+      <path d="M 190,165 C 200,172 210,165 210,165" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" />
+      <!-- Segment 3 (Orange) -->
+      <path d="M 215,135 L 250,135 L 250,165 L 210,165 Z" fill="url(#orangeGrad)" />
+      <path d="M 230,165 C 240,172 250,165 250,165" fill="none" stroke="url(#orangeGrad)" stroke-width="8" stroke-linecap="round" />
+      <!-- Segment 4 (Yellow) -->
+      <path d="M 250,135 L 285,135 L 290,165 L 250,165 Z" fill="url(#goldGrad)" />
+      <path d="M 270,165 C 280,172 290,165 290,165" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" />
+      <!-- Segment 5 (Orange) -->
+      <path d="M 285,135 L 320,135 L 330,165 L 290,165 Z" fill="url(#orangeGrad)" />
+      <path d="M 310,165 C 320,172 330,165 330,165" fill="none" stroke="url(#orangeGrad)" stroke-width="8" stroke-linecap="round" />
+      <!-- Segment 6 (Yellow/Orange edge) -->
+      <path d="M 320,135 L 350,135 L 370,165 L 330,165 Z" fill="url(#goldGrad)" />
+      <path d="M 350,165 C 360,172 370,165 370,165" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" />
+
+      <!-- Awning Valance (scalloped bottom effect) -->
+      <path d="M 130,165 Q 150,175 170,165 Q 190,175 210,165 Q 230,175 250,165 Q 270,175 290,165 Q 310,175 330,165 Q 350,175 370,165" fill="none" stroke="#FFFFFF" stroke-width="2" />
+      <!-- Awning supports / pillars -->
+      <rect x="165" y="165" width="8" height="40" fill="#144C20" opacity="0.8" />
+      <rect x="327" y="165" width="8" height="40" fill="#144C20" opacity="0.8" />
+    </g>
+
+    <!-- INSIDE THE BASKET GOODS (Rice, Cooking Oil, Box) -->
+    <g id="basketGoods">
+      <!-- 1. Rice Sack (Beras) - Left Item -->
+      <g id="riceSack">
+        <path d="M 175,225 C 172,205 180,185 210,185 C 240,185 248,205 245,225 C 243,240 178,240 175,225 Z" fill="url(#creamGrad)" stroke="#BCAAA4" stroke-width="2" />
+        <!-- Tied rope on sack -->
+        <ellipse cx="210" cy="190" rx="18" ry="4" fill="#A1887F" />
+        <path d="M 205,190 Q 200,200 202,205 M 215,190 Q 220,200 218,205" fill="none" stroke="#A1887F" stroke-width="2" />
+        <!-- Rice heap inside sack opening -->
+        <path d="M 195,185 C 200,180 220,180 225,185 Z" fill="#FFFFFF" />
+        <circle cx="205" cy="183" r="2" fill="#EEEEEE" />
+        <circle cx="210" cy="182" r="2" fill="#FFFFFF" />
+        <circle cx="215" cy="183" r="2" fill="#EEEEEE" />
+      </g>
+
+      <!-- 2. Cooking Oil Bottle (Minyak Goreng) - Center Item -->
+      <g id="oilBottle">
+        <!-- Bottle Body -->
+        <path d="M 252,225 L 252,200 C 252,193 258,187 265,186 L 265,178 L 273,178 L 273,186 C 280,187 286,193 286,200 L 286,225 Z" fill="url(#goldGrad)" stroke="#FFB300" stroke-width="1.5" />
+        <!-- Oil Bottle Cap -->
+        <rect x="264" y="174" width="10" height="5" rx="1" fill="#FF8F00" />
+        <!-- Liquid reflection / Label -->
+        <rect x="256" y="200" width="26" height="20" rx="2" fill="#FFF8E1" opacity="0.3" />
+        <line x1="265" y1="205" x2="273" y2="205" stroke="#FF8F00" stroke-width="2" />
+      </g>
+
+      <!-- 3. Sugar/Flour Package - Right Item -->
+      <g id="sugarPackage">
+        <rect x="282" y="190" width="40" height="38" rx="4" transform="rotate(10, 302, 209)" fill="#FFFFFF" stroke="#CFD8DC" stroke-width="2" />
+        <!-- Red/Blue graphic stripe on package -->
+        <path d="M 283,205 L 322,212 L 321,217 L 282,210 Z" fill="#E53935" />
+        <text x="302" y="206" font-family="'Inter', sans-serif" font-weight="bold" font-size="8" fill="#1E88E5" text-anchor="middle" transform="rotate(10, 302, 209)">GULA</text>
+      </g>
+    </g>
+
+    <!-- GREEN SHOPPING BASKET -->
+    <g id="shoppingBasket">
+      <!-- Basket Rim / Top lip -->
+      <rect x="165" y="222" width="170" height="14" rx="7" fill="url(#greenGrad)" />
+      <!-- Basket Base -->
+      <path d="M 175,234 L 185,282 C 187,290 195,296 204,296 L 296,296 C 305,296 313,290 315,282 L 325,234 Z" fill="url(#greenGrad)" />
+      <!-- Basket vertical grill designs (White/Yellow stripes) -->
+      <rect x="195" y="246" width="6" height="34" rx="3" fill="#FFB300" />
+      <rect x="299" y="246" width="6" height="34" rx="3" fill="#FFB300" />
+      <!-- Twin Leaves Logo in Center of Basket -->
+      <g id="basketLeaves" fill="#FFFFFF">
+        <path d="M 250,285 C 250,285 240,268 250,258 C 255,268 250,285 250,285 Z" />
+        <path d="M 250,285 C 250,285 260,268 250,258 C 245,268 250,285 250,285 Z" opacity="0.8" />
+      </g>
+      <!-- Center border dividing ovals -->
+      <rect x="247" y="215" width="6" height="20" rx="3" fill="url(#greenGrad)" stroke="#FFFFFF" stroke-width="1" />
+    </g>
+    
+  </g>
+
+  <!-- ================= BRAND TYPOGRAPHY ================= -->
+  <g id="brandTypography" filter="url(#subtleShadow)">
+    
+    <!-- "— TOKO SEMBAKO —" -->
+    <g id="tokoSembakoHeader">
+      <!-- Left Line -->
+      <line x1="85" y1="335" x2="145" y2="335" stroke="#1E5E3A" stroke-width="3" stroke-linecap="round" />
+      <!-- Text -->
+      <text x="250" y="341" font-family="'Outfit', 'Inter', sans-serif" font-weight="800" font-size="19" fill="#1E5E3A" letter-spacing="4" text-anchor="middle">TOKO SEMBAKO</text>
+      <!-- Right Line -->
+      <line x1="355" y1="335" x2="415" y2="335" stroke="#1E5E3A" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- "Asnah" in large Serif typography -->
+    <text x="250" y="420" font-family="'Georgia', 'Times New Roman', serif" font-weight="900" font-size="82" fill="url(#orangeGrad)" letter-spacing="-1" text-anchor="middle">Asnah</text>
+
+    <!-- Tagline: "Lengkap • Hemat • Terpercaya" -->
+    <g id="tagline">
+      <!-- Left gold highlight dot/line -->
+      <line x1="75" y1="452" x2="110" y2="452" stroke="#FF9800" stroke-width="3" stroke-linecap="round" />
+      <!-- Tagline Text -->
+      <text x="250" y="458" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="16" fill="#1E5E3A" letter-spacing="1" text-anchor="middle">
+        Lengkap <tspan fill="#FF9800">•</tspan> Hemat <tspan fill="#FF9800">•</tspan> Terpercaya
+      </text>
+      <!-- Right gold highlight dot/line -->
+      <line x1="390" y1="452" x2="425" y2="452" stroke="#FF9800" stroke-width="3" stroke-linecap="round" />
+    </g>
+    
+  </g>
+</svg>
